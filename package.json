@@ -1,0 +1,34 @@
+{
+  "name": "@lxgicstudios/timeblocks",
+  "version": "1.0.0",
+  "description": "Time blocking scheduler. Plan your day in blocks, protect your deep work time.",
+  "main": "dist/index.js",
+  "bin": {
+    "tb": "dist/cli.js",
+    "timeblocks": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "time-blocking",
+    "calendar",
+    "scheduling",
+    "productivity",
+    "deep-work",
+    "planning",
+    "cli"
+  ],
+  "author": "LXGIC Studios <lxgicstudios@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lxgicstudios/timeblocks.git"
+  },
+  "homepage": "https://github.com/lxgicstudios/timeblocks#readme",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
